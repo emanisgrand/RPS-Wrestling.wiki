@@ -1,4 +1,4 @@
-The grapple system v.0
+## Combat Manager v.0
 
 `
         
