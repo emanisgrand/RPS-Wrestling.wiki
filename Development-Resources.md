@@ -4,4 +4,8 @@ Welcome to the RPS-Wrestling wiki!
 
 🔬 - [Lambda Expressions](http://www.blockypixel.com/2012/09/c-in-unity3d-dynamic-methods-with-lambda-expressions/)
 
-[Booker T's Stats page](http://jtc.yoll.net/bookert.htm) From WWF No Mercy (N64)
+[No Mercy fan page](http://jtc.yoll.net/) Wrestler Stats 
+
+## Grapple System
+Grappling hook systems might work for what I want to accomplish
+[Grappling hook video](https://www.youtube.com/watch?v=sHhzWlrTgJo)
