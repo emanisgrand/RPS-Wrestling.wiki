@@ -1,4 +1,7 @@
-## Combat Manager v.0
+### Possible Decision Tree for RPS System
+[img](img:url)
+
+### Combat Manager v.0
 
 `
         
