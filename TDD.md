@@ -3,7 +3,7 @@
 
 ### Combat Manager v.0
 
-`
+```
         
            public class CombatManager : Monobehavior {
 
@@ -40,5 +40,5 @@
           //There may need to be some kind of disengagement from the switch conditions.
        }
     }
-`
+```
 
