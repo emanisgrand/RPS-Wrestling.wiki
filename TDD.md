@@ -3,9 +3,7 @@
 
 ### Combat Manager v.0
 
-```
-        
-           public class CombatManager : Monobehavior {
+```           public class CombatManager : Monobehavior {
 
              public enum CombatState {
                 Neutral, Grapple, Choice, Win, Lose
@@ -39,6 +37,5 @@
          } 
           //There may need to be some kind of disengagement from the switch conditions.
        }
-    }
-```
+    }```
 
