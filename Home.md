@@ -1,5 +1,7 @@
 Welcome to the RPS-Wrestling wiki!
 
+## [GDD Template](https://drive.google.com/drive/u/0/folders/1amE5SNW8Bbk-I40HZiSBcknrJtEOkOhl)
+
 ### Animations
 - Phase 1 - Downloaded from [Mixamo](https://www.mixamo.com/#/)
 - Phase 2 - 🔬 Editing downloaded Mixamo animations 
