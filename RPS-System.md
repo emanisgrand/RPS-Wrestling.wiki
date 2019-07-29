@@ -1,7 +1,7 @@
-## What does the RPS System need Access to?
+## What will the RPS System need Access to?
 
-1. Player Animator.
-2. Opponent Animator.
+1. Player Animator
+2. Opponent Animator
 3. Grapple boolean
 
 ## Should it have a UI?
