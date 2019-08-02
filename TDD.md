@@ -1,64 +1,31 @@
 ## Game Flowchart
 
+### Win / Lose coniditons
+- Win takes 1 health away from opponent
+- Lose takes 1 health away from you
+- Draw does nothing.
+- If anyone's health is lower than 0, they lose
+
+To enact this:
+At the moment, and in order to reach the milestone, it will be handled by individual scripts on both the player and the opponent. 
+
+However, this would be better handled by having one script that holds health each player can call. 
+I believe this is the way Entity Component Systems work, but I have little practice with this. So for **Phase 2 Milestones**, the following references are available for R&D.
+
+### ECS References
+- [Brackeys ECS Tutorial](https://www.youtube.com/watch?v=_U9wRgQyy6s) 
+- [Medium article on ECS](https://medium.com/improbable-engineering/ask-the-unity-expert-what-is-the-ecs-37616ae375ef)
+- [Unity Official ECS Tutorial video](https://www.youtube.com/playlist?list=PLX2vGYjWbI0S4yHZwjDI1boIrYStpBCdN)
+- [Unity ECS + C# Job System example](https://github.com/keijiro/Voxelman)
+- [SpatialOS GDK](https://github.com/spatialos/gdk-for-unity) as mentioned in the [Medium article](https://medium.com/improbable-engineering/ask-the-unity-expert-what-is-the-ecs-37616ae375ef)
+
+
+
 ### A bool system 
 The following code is a great example of creating a class within a class, as well as a boolean method using getters and setters.
 This is yet another potential fix for implementing the _Combat System_
 
 Example from [InputValue.cs](https://github.com/emanisgrand/Advanced2D-Platforming/blob/4857970cc88f0b3136d7405e7c098a24b6910267/Assets/Scripts/Input/InputManager.cs) in 
-```
-public bool value{           // here we declare the boolean and call it value.
-        get{                     // I believe this is how we start using switch conditions, we start with get
-            var val = Input.GetAxis(axisName);   
-
-            switch(condition){                      
-                case Condition.GreaterThan:    
-                return val > offValue;           
-                case Condition.LessThan:    
-                return val < offValue;
-            }
-            return false;       // Something must be returned and since this is a bool, we return false;
-        }
-    }
-```
-
-
-### Combat Manager v.0
-
-```           public class CombatManager : Monobehavior {
-
-             public enum CombatState {
-                Neutral, Grapple, Choice, Win, Lose
-            }
-
-             private CombatState combatState = CombatState.Neutral;
-
-              void Update() {
-                switch (combatState) {
-             
-                  case: combatState.Neutral:
-                  RegularControls(); 
-                  break;
-
-                  case: combatState.Grapple:
-                  RockPaperScissors();
-                  break;
-
-                  case: combatState.Win:
-                  ExecuteToss();
-                  break;      
-
-                  case: combatState.Lose:
-                  YouAreTossed();
-                  break;  
-       
-                  case: combatState.Choice:
-                  MakeAChoice();
-                  break;  
-
-         } 
-          //There may need to be some kind of disengagement from the switch conditions.
-       }
-    }
 
 ### Possible Decision Tree for RPS System
 ![img](https://trello-attachments.s3.amazonaws.com/5d35ee46e4ebad56dad9ad4b/5d35ee6ba07cab28a7e87776/8537cc97d10d2a55c34d071651711817/Decision_Tree.png)
