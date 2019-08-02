@@ -15,4 +15,5 @@ I've seen a lot of those [Mix & Jam](https://www.youtube.com/channel/UCLyVUwlB_H
 
 ### Phase 2 
 **Pinfall!**
+
 Whenever a character is down to 0 health, the other character will pin the loser, and a countdown to 3 will initiate. The loser cannot get up. Once at three, the match is over and a winner is declared. 
