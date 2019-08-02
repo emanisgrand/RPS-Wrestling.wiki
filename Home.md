@@ -13,5 +13,6 @@ It will have a slight sway back and forth between the two opponents with a bit o
 
 I've seen a lot of those [Mix & Jam](https://www.youtube.com/channel/UCLyVUwlB_Hahir_VsKkGPIA/featured) videos where the guy uses a combination of [DoTween]() and [Cinemachine](). This would work well for what I want to accomplish for the camera system.
 
-### Pinfall!    **Phase 2**
+### Phase 2 
+**Pinfall!**
 Whenever a character is down to 0 health, the other character will pin the loser, and a countdown to 3 will initiate. The loser cannot get up. Once at three, the match is over and a winner is declared. 
