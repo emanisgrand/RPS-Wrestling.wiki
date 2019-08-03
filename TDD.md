@@ -6,6 +6,9 @@
 - Draw does nothing.
 - If anyone's health is lower than 0, they lose
 
+#### Losing
+
+
 To enact this:
 At the moment, and in order to reach the milestone, it will be handled by individual scripts on both the player and the opponent. 
 
