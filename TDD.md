@@ -7,6 +7,11 @@
 - If anyone's health is lower than 0, they lose
 
 #### Losing
+When you lose:
+- Controls are removed
+- A new screen appears that asks if you want a rematch
+    - Yes: The match starts again and health is reset
+    - No: End of game screen / Title screen
 
 
 To enact this:
