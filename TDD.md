@@ -6,7 +6,7 @@
 - Draw does nothing.
 - If anyone's health is lower than 0, they lose
 
-#### Losing
+#### Win/Lose screen
 When you lose:
 - Controls are removed
 - A new screen appears that asks if you want a rematch
