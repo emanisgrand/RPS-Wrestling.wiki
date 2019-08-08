@@ -18,7 +18,11 @@ To enact this:
 At the moment, and in order to reach the milestone, it will be handled by individual scripts on both the player and the opponent. 
 
 However, this would be better handled by having one script that holds health each player can call. 
-I believe this is the way Entity Component Systems work, but I have little practice with this. So for **Phase 2 Milestones**, the following references are available for R&D.
+I believe this is the way Entity Component Systems work, but I have little practice with this. 
+
+### Abstract Behavior
+the Abstract Behavior class is a system that can hold several components within a method, and as long as new classes inherit from Abstract Behavior, many of the classes therein can be used more proteanly in other classes.
+I use Abstract Behavior in the Advanced 2D platformer in this way to give most of the player's abilities one class from which to draw all the necessary methods and their signatures. Refer to it for more clarity on this. 
 
 ### ECS References
 - [Brackeys ECS Tutorial](https://www.youtube.com/watch?v=_U9wRgQyy6s) 
